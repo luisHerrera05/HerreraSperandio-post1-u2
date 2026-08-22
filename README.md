@@ -54,11 +54,4 @@ relación `aria-describedby`. Es la opción más simple y robusta
 frente a variaciones de soporte de tecnologías de asistencia,
 aunque añade una palabra extra al texto del label.
 
-## Cómo visualizar el proyecto
-1. Clonar el repositorio: `git clone [URL-del-repo]`
-2. Abrir la carpeta en Visual Studio Code
-3. Clic derecho en index.html o registro.html → "Open with Live Server"
 
-## Capturas de pantalla
-![Página principal](parte-1-pagina-semantica/img/captura-01.png)
-![Formulario completo](parte-2-formulario-registro/img/captura-01.png)
